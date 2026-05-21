@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS api_sumativa3;
+USE api_sumativa3;
+
+CREATE TABLE IF NOT EXISTS cliente (
+  id_cliente INT PRIMARY KEY AUTO_INCREMENT,
+  nombre     VARCHAR(100) NOT NULL,
+  email      VARCHAR(150) NOT NULL UNIQUE,
+  telefono   VARCHAR(20)  NOT NULL,
+  created_at DATETIME     DEFAULT CURRENT_TIMESTAMP
+);
